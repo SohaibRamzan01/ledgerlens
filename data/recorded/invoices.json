@@ -1,0 +1,1557 @@
+{
+  "cloudline": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "placeholder",
+    "totalMs": 2800,
+    "steps": [
+      {
+        "id": "upload",
+        "label": "Upload",
+        "ms": 80
+      },
+      {
+        "id": "read",
+        "label": "Read document",
+        "ms": 2200
+      },
+      {
+        "id": "extract",
+        "label": "Extract fields",
+        "ms": 360
+      },
+      {
+        "id": "check",
+        "label": "Check the maths",
+        "ms": 120
+      },
+      {
+        "id": "ledger",
+        "label": "Add to ledger",
+        "ms": 40
+      }
+    ],
+    "output": {
+      "vendorName": {
+        "value": "Cloudline Software",
+        "box_2d": [
+          88,
+          80,
+          130,
+          630
+        ],
+        "confidence": "high"
+      },
+      "vendorAddress": {
+        "value": "120 Harbor Lane, Portland, OR 97205",
+        "box_2d": [
+          142,
+          80,
+          170,
+          705
+        ],
+        "confidence": "high"
+      },
+      "vendorTaxId": {
+        "value": "US-FICTION-01842",
+        "box_2d": [
+          176,
+          80,
+          199,
+          580
+        ],
+        "confidence": "high"
+      },
+      "invoiceNumber": {
+        "value": "CL-2026-1042",
+        "box_2d": [
+          211,
+          675,
+          235,
+          920
+        ],
+        "confidence": "high"
+      },
+      "invoiceDate": {
+        "value": "2026-11-02",
+        "box_2d": [
+          253,
+          675,
+          277,
+          920
+        ],
+        "confidence": "high"
+      },
+      "dueDate": {
+        "value": "2026-12-02",
+        "box_2d": [
+          295,
+          675,
+          319,
+          920
+        ],
+        "confidence": "high"
+      },
+      "currency": {
+        "value": "USD",
+        "box_2d": [
+          291,
+          80,
+          315,
+          161
+        ],
+        "confidence": "high"
+      },
+      "billTo": {
+        "value": "Juniper Studio LLC",
+        "box_2d": [
+          248,
+          80,
+          276,
+          493
+        ],
+        "confidence": "high"
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Workspace subscription · November",
+            "box_2d": [
+              371,
+              80,
+              398,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 8,
+            "box_2d": [
+              371,
+              578,
+              393,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 24,
+            "box_2d": [
+              371,
+              663,
+              393,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 192,
+            "box_2d": [
+              371,
+              813,
+              398,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Cloud hosting add-on",
+            "box_2d": [
+              413,
+              80,
+              440,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 1,
+            "box_2d": [
+              413,
+              578,
+              435,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 48,
+            "box_2d": [
+              413,
+              663,
+              435,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 48,
+            "box_2d": [
+              413,
+              813,
+              440,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        }
+      ],
+      "subtotal": {
+        "value": 240,
+        "box_2d": [
+          676,
+          775,
+          703,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxRate": {
+        "value": 8,
+        "box_2d": [
+          710,
+          775,
+          737,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxAmount": {
+        "value": 19.2,
+        "box_2d": [
+          745,
+          775,
+          771,
+          920
+        ],
+        "confidence": "high"
+      },
+      "discount": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "total": {
+        "value": 259.2,
+        "box_2d": [
+          819,
+          750,
+          857,
+          920
+        ],
+        "confidence": "high"
+      },
+      "paymentTerms": {
+        "value": "Net 30. Payment by bank transfer.",
+        "box_2d": [
+          900,
+          80,
+          938,
+          920
+        ],
+        "confidence": "high"
+      }
+    }
+  },
+  "paper-and-pine": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "placeholder",
+    "totalMs": 2800,
+    "steps": [
+      {
+        "id": "upload",
+        "label": "Upload",
+        "ms": 80
+      },
+      {
+        "id": "read",
+        "label": "Read document",
+        "ms": 2200
+      },
+      {
+        "id": "extract",
+        "label": "Extract fields",
+        "ms": 360
+      },
+      {
+        "id": "check",
+        "label": "Check the maths",
+        "ms": 120
+      },
+      {
+        "id": "ledger",
+        "label": "Add to ledger",
+        "ms": 40
+      }
+    ],
+    "output": {
+      "vendorName": {
+        "value": "Paper & Pine Supply",
+        "box_2d": [
+          88,
+          80,
+          130,
+          630
+        ],
+        "confidence": "high"
+      },
+      "vendorAddress": {
+        "value": "14 Willow Mews, Bristol, BS1 4EX, UK",
+        "box_2d": [
+          142,
+          80,
+          170,
+          705
+        ],
+        "confidence": "high"
+      },
+      "vendorTaxId": {
+        "value": "GB-FICTION-20481",
+        "box_2d": [
+          176,
+          80,
+          199,
+          580
+        ],
+        "confidence": "high"
+      },
+      "invoiceNumber": {
+        "value": "PP-2026-0861",
+        "box_2d": [
+          211,
+          675,
+          235,
+          920
+        ],
+        "confidence": "high"
+      },
+      "invoiceDate": {
+        "value": "2026-11-04",
+        "box_2d": [
+          253,
+          675,
+          277,
+          920
+        ],
+        "confidence": "high"
+      },
+      "dueDate": {
+        "value": "2026-12-04",
+        "box_2d": [
+          295,
+          675,
+          319,
+          920
+        ],
+        "confidence": "high"
+      },
+      "currency": {
+        "value": "GBP",
+        "box_2d": [
+          291,
+          80,
+          315,
+          161
+        ],
+        "confidence": "high"
+      },
+      "billTo": {
+        "value": "Alder Works Ltd",
+        "box_2d": [
+          248,
+          80,
+          276,
+          493
+        ],
+        "confidence": "high"
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "A5 recycled notebooks",
+            "box_2d": [
+              371,
+              80,
+              398,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 4,
+            "box_2d": [
+              371,
+              578,
+              393,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 8.5,
+            "box_2d": [
+              371,
+              663,
+              393,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 34,
+            "box_2d": [
+              371,
+              813,
+              398,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Black pen sets",
+            "box_2d": [
+              413,
+              80,
+              440,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 3,
+            "box_2d": [
+              413,
+              578,
+              435,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 6,
+            "box_2d": [
+              413,
+              663,
+              435,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 18,
+            "box_2d": [
+              413,
+              813,
+              440,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "A4 paper reams",
+            "box_2d": [
+              455,
+              80,
+              482,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 5,
+            "box_2d": [
+              455,
+              578,
+              477,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 7.2,
+            "box_2d": [
+              455,
+              663,
+              477,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 36,
+            "box_2d": [
+              455,
+              813,
+              482,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Printer toner cartridges",
+            "box_2d": [
+              497,
+              80,
+              524,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 2,
+            "box_2d": [
+              497,
+              578,
+              519,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 32,
+            "box_2d": [
+              497,
+              663,
+              519,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 64,
+            "box_2d": [
+              497,
+              813,
+              524,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Window envelopes · box",
+            "box_2d": [
+              539,
+              80,
+              566,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 1,
+            "box_2d": [
+              539,
+              578,
+              561,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 12,
+            "box_2d": [
+              539,
+              663,
+              561,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 12,
+            "box_2d": [
+              539,
+              813,
+              566,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Document folders",
+            "box_2d": [
+              581,
+              80,
+              608,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 8,
+            "box_2d": [
+              581,
+              578,
+              603,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 2,
+            "box_2d": [
+              581,
+              663,
+              603,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 16,
+            "box_2d": [
+              581,
+              813,
+              608,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        }
+      ],
+      "subtotal": {
+        "value": 180,
+        "box_2d": [
+          676,
+          775,
+          703,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxRate": {
+        "value": 20,
+        "box_2d": [
+          710,
+          775,
+          737,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxAmount": {
+        "value": 36,
+        "box_2d": [
+          745,
+          775,
+          771,
+          920
+        ],
+        "confidence": "high"
+      },
+      "discount": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "total": {
+        "value": 216,
+        "box_2d": [
+          819,
+          750,
+          857,
+          920
+        ],
+        "confidence": "high"
+      },
+      "paymentTerms": {
+        "value": "Net 30. VAT at 20% on all goods.",
+        "box_2d": [
+          900,
+          80,
+          938,
+          920
+        ],
+        "confidence": "high"
+      }
+    }
+  },
+  "little-elm": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "placeholder",
+    "totalMs": 2800,
+    "steps": [
+      {
+        "id": "upload",
+        "label": "Upload",
+        "ms": 80
+      },
+      {
+        "id": "read",
+        "label": "Read document",
+        "ms": 2200
+      },
+      {
+        "id": "extract",
+        "label": "Extract fields",
+        "ms": 360
+      },
+      {
+        "id": "check",
+        "label": "Check the maths",
+        "ms": 120
+      },
+      {
+        "id": "ledger",
+        "label": "Add to ledger",
+        "ms": 40
+      }
+    ],
+    "output": {
+      "vendorName": {
+        "value": "Little Elm Bistro",
+        "box_2d": [
+          84,
+          71,
+          133,
+          929
+        ],
+        "confidence": "high"
+      },
+      "vendorAddress": {
+        "value": "8 Maple Walk, Portland, OR 97205",
+        "box_2d": [
+          144,
+          71,
+          178,
+          929
+        ],
+        "confidence": "high"
+      },
+      "vendorTaxId": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "invoiceNumber": {
+        "value": "R-1048",
+        "box_2d": [
+          251,
+          538,
+          279,
+          924
+        ],
+        "confidence": "high"
+      },
+      "invoiceDate": {
+        "value": "2026-11-06",
+        "box_2d": [
+          289,
+          538,
+          317,
+          924
+        ],
+        "confidence": "high"
+      },
+      "dueDate": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "currency": {
+        "value": "USD",
+        "box_2d": [
+          329,
+          538,
+          357,
+          693
+        ],
+        "confidence": "high"
+      },
+      "billTo": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Seasonal lunch bowl",
+            "box_2d": [
+              378,
+              71,
+              409,
+              619
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 2,
+            "box_2d": [
+              406,
+              71,
+              431,
+              195
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 14,
+            "box_2d": [
+              406,
+              248,
+              431,
+              486
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 28,
+            "box_2d": [
+              378,
+              695,
+              409,
+              929
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Soup of the day",
+            "box_2d": [
+              436,
+              71,
+              467,
+              619
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 1,
+            "box_2d": [
+              463,
+              71,
+              489,
+              195
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 6.5,
+            "box_2d": [
+              463,
+              248,
+              489,
+              486
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 6.5,
+            "box_2d": [
+              436,
+              695,
+              467,
+              929
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Filter coffee",
+            "box_2d": [
+              493,
+              71,
+              524,
+              619
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 2,
+            "box_2d": [
+              521,
+              71,
+              547,
+              195
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 3.75,
+            "box_2d": [
+              521,
+              248,
+              547,
+              486
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 7.5,
+            "box_2d": [
+              493,
+              695,
+              524,
+              929
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        }
+      ],
+      "subtotal": {
+        "value": 42,
+        "box_2d": [
+          633,
+          695,
+          664,
+          929
+        ],
+        "confidence": "high"
+      },
+      "taxRate": {
+        "value": 8,
+        "box_2d": [
+          673,
+          695,
+          704,
+          929
+        ],
+        "confidence": "high"
+      },
+      "taxAmount": {
+        "value": 3.36,
+        "box_2d": [
+          713,
+          695,
+          744,
+          929
+        ],
+        "confidence": "high"
+      },
+      "discount": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "total": {
+        "value": 45.36,
+        "box_2d": [
+          800,
+          648,
+          844,
+          929
+        ],
+        "confidence": "high"
+      },
+      "paymentTerms": {
+        "value": "Paid by card. Thank you for visiting.",
+        "box_2d": [
+          896,
+          71,
+          940,
+          929
+        ],
+        "confidence": "high"
+      }
+    }
+  },
+  "form-and-field": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "placeholder",
+    "totalMs": 2800,
+    "steps": [
+      {
+        "id": "upload",
+        "label": "Upload",
+        "ms": 80
+      },
+      {
+        "id": "read",
+        "label": "Read document",
+        "ms": 2200
+      },
+      {
+        "id": "extract",
+        "label": "Extract fields",
+        "ms": 360
+      },
+      {
+        "id": "check",
+        "label": "Check the maths",
+        "ms": 120
+      },
+      {
+        "id": "ledger",
+        "label": "Add to ledger",
+        "ms": 40
+      }
+    ],
+    "output": {
+      "vendorName": {
+        "value": "Form & Field Design",
+        "box_2d": [
+          88,
+          80,
+          130,
+          630
+        ],
+        "confidence": "high"
+      },
+      "vendorAddress": {
+        "value": "22 Rue des Ateliers, Lyon 69002, France",
+        "box_2d": [
+          142,
+          80,
+          170,
+          705
+        ],
+        "confidence": "high"
+      },
+      "vendorTaxId": {
+        "value": "FR-FICTION-71820",
+        "box_2d": [
+          176,
+          80,
+          199,
+          580
+        ],
+        "confidence": "high"
+      },
+      "invoiceNumber": {
+        "value": "FF-2026-0193",
+        "box_2d": [
+          211,
+          675,
+          235,
+          920
+        ],
+        "confidence": "high"
+      },
+      "invoiceDate": {
+        "value": "2026-11-08",
+        "box_2d": [
+          253,
+          675,
+          277,
+          920
+        ],
+        "confidence": "high"
+      },
+      "dueDate": {
+        "value": "2026-12-08",
+        "box_2d": [
+          295,
+          675,
+          319,
+          920
+        ],
+        "confidence": "high"
+      },
+      "currency": {
+        "value": "EUR",
+        "box_2d": [
+          291,
+          80,
+          315,
+          161
+        ],
+        "confidence": "high"
+      },
+      "billTo": {
+        "value": "Birch & Co",
+        "box_2d": [
+          248,
+          80,
+          276,
+          493
+        ],
+        "confidence": "high"
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Brand identity design",
+            "box_2d": [
+              371,
+              80,
+              398,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 1,
+            "box_2d": [
+              371,
+              578,
+              393,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 1600,
+            "box_2d": [
+              371,
+              663,
+              393,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 1600,
+            "box_2d": [
+              371,
+              813,
+              398,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Website design direction",
+            "box_2d": [
+              413,
+              80,
+              440,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 1,
+            "box_2d": [
+              413,
+              578,
+              435,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 800,
+            "box_2d": [
+              413,
+              663,
+              435,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 800,
+            "box_2d": [
+              413,
+              813,
+              440,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        }
+      ],
+      "subtotal": {
+        "value": 2400,
+        "box_2d": [
+          676,
+          775,
+          703,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxRate": {
+        "value": 0,
+        "box_2d": [
+          710,
+          775,
+          737,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxAmount": {
+        "value": 0,
+        "box_2d": [
+          745,
+          775,
+          771,
+          920
+        ],
+        "confidence": "high"
+      },
+      "discount": {
+        "value": 240,
+        "box_2d": [
+          779,
+          775,
+          806,
+          920
+        ],
+        "confidence": "high"
+      },
+      "total": {
+        "value": 2160,
+        "box_2d": [
+          819,
+          750,
+          857,
+          920
+        ],
+        "confidence": "high"
+      },
+      "paymentTerms": {
+        "value": "Net 30. Loyalty discount 10%. Tax exempt (0%).",
+        "box_2d": [
+          900,
+          80,
+          938,
+          920
+        ],
+        "confidence": "high"
+      }
+    }
+  },
+  "copper-desk": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "placeholder",
+    "totalMs": 2800,
+    "steps": [
+      {
+        "id": "upload",
+        "label": "Upload",
+        "ms": 80
+      },
+      {
+        "id": "read",
+        "label": "Read document",
+        "ms": 2200
+      },
+      {
+        "id": "extract",
+        "label": "Extract fields",
+        "ms": 360
+      },
+      {
+        "id": "check",
+        "label": "Check the maths",
+        "ms": 120
+      },
+      {
+        "id": "ledger",
+        "label": "Add to ledger",
+        "ms": 40
+      }
+    ],
+    "output": {
+      "vendorName": {
+        "value": "Copper Desk Equipment",
+        "box_2d": [
+          88,
+          80,
+          130,
+          630
+        ],
+        "confidence": "high"
+      },
+      "vendorAddress": {
+        "value": "41 Cedar Avenue, Austin, TX 78701",
+        "box_2d": [
+          142,
+          80,
+          170,
+          705
+        ],
+        "confidence": "high"
+      },
+      "vendorTaxId": {
+        "value": "US-FICTION-39012",
+        "box_2d": [
+          176,
+          80,
+          199,
+          580
+        ],
+        "confidence": "high"
+      },
+      "invoiceNumber": {
+        "value": "CD-2026-0326",
+        "box_2d": [
+          211,
+          675,
+          235,
+          920
+        ],
+        "confidence": "high"
+      },
+      "invoiceDate": {
+        "value": "2026-11-10",
+        "box_2d": [
+          253,
+          675,
+          277,
+          920
+        ],
+        "confidence": "high"
+      },
+      "dueDate": {
+        "value": "2026-12-10",
+        "box_2d": [
+          295,
+          675,
+          319,
+          920
+        ],
+        "confidence": "high"
+      },
+      "currency": {
+        "value": "USD",
+        "box_2d": [
+          291,
+          80,
+          315,
+          161
+        ],
+        "confidence": "high"
+      },
+      "billTo": {
+        "value": "Meadow Office LLC",
+        "box_2d": [
+          248,
+          80,
+          276,
+          493
+        ],
+        "confidence": "high"
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Adjustable monitor arm",
+            "box_2d": [
+              371,
+              80,
+              398,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 3,
+            "box_2d": [
+              371,
+              578,
+              393,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 120,
+            "box_2d": [
+              371,
+              663,
+              393,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 360,
+            "box_2d": [
+              371,
+              813,
+              398,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        },
+        {
+          "description": {
+            "value": "Wireless keyboard",
+            "box_2d": [
+              413,
+              80,
+              440,
+              555
+            ],
+            "confidence": "high"
+          },
+          "qty": {
+            "value": 2,
+            "box_2d": [
+              413,
+              578,
+              435,
+              643
+            ],
+            "confidence": "high"
+          },
+          "unitPrice": {
+            "value": 45,
+            "box_2d": [
+              413,
+              663,
+              435,
+              793
+            ],
+            "confidence": "high"
+          },
+          "lineTotal": {
+            "value": 90,
+            "box_2d": [
+              413,
+              813,
+              440,
+              920
+            ],
+            "confidence": "high"
+          },
+          "currency": {
+            "value": null,
+            "box_2d": null,
+            "confidence": "low"
+          }
+        }
+      ],
+      "subtotal": {
+        "value": 450,
+        "box_2d": [
+          676,
+          775,
+          703,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxRate": {
+        "value": 10,
+        "box_2d": [
+          710,
+          775,
+          737,
+          920
+        ],
+        "confidence": "high"
+      },
+      "taxAmount": {
+        "value": 45,
+        "box_2d": [
+          745,
+          775,
+          771,
+          920
+        ],
+        "confidence": "high"
+      },
+      "discount": {
+        "value": null,
+        "box_2d": null,
+        "confidence": "low"
+      },
+      "total": {
+        "value": 575,
+        "box_2d": [
+          819,
+          750,
+          857,
+          920
+        ],
+        "confidence": "high"
+      },
+      "paymentTerms": {
+        "value": "Net 30. Sales tax 10%.",
+        "box_2d": [
+          900,
+          80,
+          938,
+          920
+        ],
+        "confidence": "high"
+      }
+    }
+  }
+}

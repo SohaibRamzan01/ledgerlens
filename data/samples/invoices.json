@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cloudline",
+    "title": "SaaS subscription",
+    "meta": "USD · 2 items · sales tax",
+    "image": "/samples/cloudline.png",
+    "width": 800,
+    "height": 1050
+  },
+  {
+    "id": "paper-and-pine",
+    "title": "Office supplies",
+    "meta": "GBP · 6 items · VAT 20%",
+    "image": "/samples/paper-and-pine.png",
+    "width": 800,
+    "height": 1050
+  },
+  {
+    "id": "little-elm",
+    "title": "Restaurant receipt",
+    "meta": "USD · thermal receipt",
+    "image": "/samples/little-elm.png",
+    "width": 420,
+    "height": 900
+  },
+  {
+    "id": "form-and-field",
+    "title": "Design agency",
+    "meta": "EUR · 10% discount",
+    "image": "/samples/form-and-field.png",
+    "width": 800,
+    "height": 1050
+  },
+  {
+    "id": "copper-desk",
+    "title": "Find the error",
+    "meta": "USD · total mismatch",
+    "image": "/samples/copper-desk.png",
+    "width": 800,
+    "height": 1050
+  }
+]
