@@ -2,7 +2,7 @@
 
 Drop an invoice. Get a checked spreadsheet row.
 
-[Live demo](https://ledgerlens.vercel.app) · [Source](https://github.com/SohaibRamzan01/ledgerlens)
+[Live demo](https://ledgerlens-sohaib.vercel.app) · [Source](https://github.com/SohaibRamzan01/ledgerlens)
 
 LedgerLens turns invoice and receipt images into editable, checked ledger rows. Built for bookkeepers, accountants, small businesses and finance operations teams. The document stays beside its extracted data, with linked field boxes so every figure can be traced to its source.
 

@@ -3,7 +3,7 @@ export const app = {
   slug: "ledgerlens",
   tagline: "Drop an invoice. Get a checked spreadsheet row.",
   repoUrl: "https://github.com/SohaibRamzan01/ledgerlens",
-  liveUrl: "https://ledgerlens.vercel.app",
+  liveUrl: "https://ledgerlens-sohaib.vercel.app",
   portfolioUrl: "https://muhammadsohaib.vercel.app",
   upworkUrl: "https://www.upwork.com/freelancers/sohaibramzan",
 } as const;
