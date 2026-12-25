@@ -386,7 +386,7 @@
 @keyframes row-loop {
   0%,
   62% {
-    opacity: 0.3;
+    opacity: 0.75;
     transform: translateY(8px) scale(0.98);
   }
   70%,
@@ -395,7 +395,7 @@
     transform: translateY(0) scale(1);
   }
   100% {
-    opacity: 0.3;
+    opacity: 0.75;
     transform: translateY(8px) scale(0.98);
   }
 }
